@@ -17,11 +17,11 @@
 ## 👨‍💻 About Me
 
 - 🐍 Python Backend Developer  
-- ⚡ Developing APIs with Django & FastAPI  
-- 🎨 Frontend with HTML & CSS  
-- 🔐 Interested in Cybersecurity  
-- 🐧 Linux & Automation Enthusiast  
-- 🚀 Building clean and scalable projects
+- ⚡ Developing scalable APIs with Django & FastAPI  
+- 🎨 Frontend Development with HTML & CSS  
+- 🔐 Cybersecurity Enthusiast  
+- 🐧 Linux & Automation Lover  
+- 🚀 Building clean, secure and efficient solutions
 
 ---
 
@@ -53,17 +53,23 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-<a href="mailto:alirezaghaderiduck@gmail.com">
+
+<a href="mailto:aghaderi78@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://t.me/alirezaghaderiduck">
+<a href="https://t.me/im_alirezaghaderi">
 <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+
+<a href="tel:+989157397845">
+<img src="https://img.shields.io/badge/Call-007ACC?style=for-the-badge&logo=googlevoice&logoColor=white" />
 </a>
 
 <a href="https://github.com/aghaderi78">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 </p>
 
 ---
