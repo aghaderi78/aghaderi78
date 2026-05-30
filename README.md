@@ -1,33 +1,34 @@
 # <p align="center">Hi 👋, I'm Alireza Ghaderi</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,100:0077b6&height=220&section=header&text=Alireza%20Ghaderi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00b4d8,100:0077b6&height=220&section=header&text=Alireza%20Ghaderi&fontSize=55&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<h3 align="center">Python Developer | Django & FastAPI Developer | Cybersecurity Enthusiast</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Python+Developer;Django+Developer;FastAPI+Developer;HTML+%26+CSS+Developer;Cybersecurity+Enthusiast" />
+</p>
 
 <p align="center">
-  Building clean backend systems, secure applications, and scalable web solutions.
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="700"/>
 </p>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-- Backend Developer focused on Python ecosystem
-- Building scalable APIs using Django & FastAPI
-- Frontend implementation with HTML & CSS
-- Linux environment & automation scripting
-- Interested in cybersecurity & web security
+- 🐍 Python Backend Developer  
+- ⚡ Developing APIs with Django & FastAPI  
+- 🎨 Frontend with HTML & CSS  
+- 🔐 Interested in Cybersecurity  
+- 🐧 Linux & Automation Enthusiast  
+- 🚀 Building clean and scalable projects
 
 ---
 
-## ⚡ Tech Stack
+## 🛠 Tech Stack
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=python,django,fastapi,html,css,linux,git,github,vscode" />
-
 </p>
 
 ---
@@ -36,16 +37,15 @@
 
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=aghaderi78&show_icons=true&theme=tokyonight&hide_border=true" />
-  
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aghaderi78&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 🔥 Activity Graph
+## 🔥 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aghaderi78&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aghaderi78&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
@@ -53,11 +53,11 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:alirezaghaderiduck@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://t.me/YOUR_ID">
+<a href="https://t.me/alirezaghaderiduck">
 <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 
